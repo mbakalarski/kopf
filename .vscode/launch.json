@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "kopf: 01-minimal",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "kopf",
+            "args": ["run", "examples/01-minimal/example.py", "--verbose"],
+            "console": "integratedTerminal",
+            "justMyCode": false
+        }
+    ]
+}

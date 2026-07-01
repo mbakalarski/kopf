@@ -31,7 +31,7 @@ docs/packages
 env
 
 # VSCode
-.vscode
+# .vscode
 
 # Idea / PyCharm
 .idea
